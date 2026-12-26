@@ -20,6 +20,12 @@ Why several processes? Between frames Blender prepares the scene mostly on the p
 
 A frame gets its final name only after it is complete, so a stopped render never leaves half a picture. Tested with Blender 5.3.1 and Windows PowerShell 5.1.
 
+If Windows says that running scripts is disabled, start it like this:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File render.ps1 -Blend spin.blend -Out frames -End 24
+```
+
 ## The set
 
 Start here: [character-starter](https://github.com/Flindar/character-starter), a simple viking and a plague doctor, one command to a finished video
